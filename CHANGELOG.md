@@ -5,3 +5,16 @@ All notable changes to Route & Ramp.
 ## [Unreleased]
 
 First beta: 0.1.0-beta.1, see [Releases](../../releases).
+
+### Added
+- Briefing, weather: slope of the planned runway (uphill or downhill), from the runway analysis of the OFP or from the sim, and the elevation of the airport.
+- Briefing, weather: the wind as an FMC or an Airbus MCDU takes it, in brackets below the METAR wind: magnetic, three digits. VRB is entered as a tailwind on the planned runway.
+- Settings: QNH in hPa or inHg. The other unit stands below.
+- Ferry fuel in yellow: the part of the route flown on it on the map, in the profile and in the flight log, and its share of the fuel on board.
+- A ferry plan that is accepted but not loaded yet: shown as a dashed yellow line. The fuel check stays "FUEL SHORT" until the tanks are loaded.
+- The words "FERRY FUEL" at the yellow part of the route, on the map and in the profile.
+- A ferry flight carries no passengers: with ferry tanks on board, or a ferry plan accepted for this OFP, the passengers and their baggage are taken out of payload, zero fuel, take-off and landing weight, and the app says so. Cargo stays. The text of the OFP is not changed.
+
+### Fixed
+- Ferry transfer: the latest start now allows for the 30 gal/h of the transfer pump. It used to be the moment the wing tanks are empty, too late when the engines burn more than that. Ferry fuel that cannot arrive in time no longer counts.
+- Headwind and crosswind now use the true direction of the runway. Where the magnetic variation is large, as in Greenland, they were off.
