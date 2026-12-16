@@ -14,6 +14,7 @@ First beta: 0.1.0-beta.1, see [Releases](../../releases).
 - A ferry plan that is accepted but not loaded yet: shown as a dashed yellow line. The fuel check stays "FUEL SHORT" until the tanks are loaded.
 - The words "FERRY FUEL" at the yellow part of the route, on the map and in the profile.
 - A ferry flight carries no passengers: with ferry tanks on board, or a ferry plan accepted for this OFP, the passengers and their baggage are taken out of payload, zero fuel, take-off and landing weight, and the app says so. Cargo stays. The text of the OFP is not changed.
+- Passengers stay on a ferry flight when the ferry system allows them with its tanks on board. The weights are then those of the sim, and the app says when somebody is missing there. Above the maximum take-off weight is then not covered by a special permit.
 
 ### Fixed
 - Ferry transfer: the latest start now allows for the 30 gal/h of the transfer pump. It used to be the moment the wing tanks are empty, too late when the engines burn more than that. Ferry fuel that cannot arrive in time no longer counts.
