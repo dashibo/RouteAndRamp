@@ -17,5 +17,5 @@ First beta: 0.1.0-beta.1, see [Releases](../../releases).
 - Passengers stay on a ferry flight when the ferry system allows them with its tanks on board. The weights are then those of the sim, and the app says when somebody is missing there. Above the maximum take-off weight is then not covered by a special permit.
 
 ### Fixed
-- Ferry transfer: the latest start now allows for the 30 gal/h of the transfer pump. It used to be the moment the wing tanks are empty, too late when the engines burn more than that. Ferry fuel that cannot arrive in time no longer counts.
+- Ferry transfer: the latest start now allows for the transfer pump of the aircraft (as the ferry system tells it, else 30 gal/h). It used to be the moment the wing tanks are empty, too late when the engines burn more than that. Ferry fuel that cannot arrive in time no longer counts.
 - Headwind and crosswind now use the true direction of the runway. Where the magnetic variation is large, as in Greenland, they were off.
